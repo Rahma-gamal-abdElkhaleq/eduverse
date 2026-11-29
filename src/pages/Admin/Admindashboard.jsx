@@ -6,7 +6,7 @@ import { EnrollmentContext } from "../../Context/EnrollmentContext";
 import { useUsers } from "../../hooks/useUsers";
 import "./Admin.css";
 
-function AdminDashboard() {
+function Admindashboard() {
   const { currentUser, role } = useContext(AuthContext);
   const { courses } = useContext(CoursesContext);
   const { enrollments } = useContext(EnrollmentContext);
@@ -49,4 +49,4 @@ function AdminDashboard() {
   );
 }
 
-export default AdminDashboard;
+export default Admindashboard;
