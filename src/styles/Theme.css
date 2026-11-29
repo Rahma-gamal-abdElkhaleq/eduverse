@@ -1,0 +1,40 @@
+/* ألوان إضافية للوضع الفاتح (بتكمّل المتغيرات الموجودة عندك: --primary و --bg-main وغيرهم) */
+:root {
+  --card-bg: #ffffff;
+  --surface-alt: #f3ebdd;
+  --surface-soft: #faf8f8;
+  --tint: #f3e5e5;
+  --placeholder-bg: #eeeeee;
+  --border-color: #e8e2e2;
+  --accent-text: #7a1f2b;
+  --danger-bg: #fdecea;
+  --danger-text: #c0392b;
+  --shadow-color: rgba(0, 0, 0, 0.08);
+}
+
+/* الوضع الداكن: بيبدّل الألوان بس لما data-theme="dark" يتحط على <html> */
+:root[data-theme="dark"] {
+  color-scheme: dark;
+
+  /* متغيراتك الأصلية اللي بتتغير */
+  --bg-main: #181312;
+  --text-primary: #f2eae6;
+  --text-secondary: #c2b5af;
+  --text-muted: #948782;
+
+  /* المتغيرات الإضافية */
+  --card-bg: #231c1b;
+  --surface-alt: #1f1817;
+  --surface-soft: #2b2322;
+  --tint: #3a2427;
+  --placeholder-bg: #332a29;
+  --border-color: #3a3130;
+  --accent-text: #e8939e;
+  --danger-bg: #3b1f1d;
+  --danger-text: #ff8f80;
+  --shadow-color: rgba(0, 0, 0, 0.4);
+}
+
+body {
+  transition: background-color 0.3s ease, color 0.3s ease;
+}

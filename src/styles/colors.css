@@ -1,0 +1,100 @@
+:root {
+
+    /* =========================
+       BRAND COLORS
+       ========================= */
+
+    --primary: #7A1F2B;
+    --primary-dark: #5A1620;
+    --primary-light: #A63A46;
+
+
+    /* =========================
+       BACKGROUND COLORS
+       ========================= */
+
+    --bg-main: #FBF8F2;
+    --bg-secondary: #F3EBDD;
+    --bg-white: #FFFFFF;
+
+
+    /* =========================
+       TEXT COLORS
+       ========================= */
+
+    --text-primary: #2B2424;
+    --text-secondary: #6B5B5B;
+    --text-light: #FFFFFF;
+    --text-muted: #8A7A7A;
+
+
+    /* =========================
+       ACCENT COLORS
+       ========================= */
+
+    --accent-gold: #C9A96E;
+    --accent-beige: #E8D5B5;
+
+
+    /* =========================
+       BORDER COLORS
+       ========================= */
+
+    --border-light: #E2D7C8;
+
+
+    /* =========================
+       STATUS COLORS
+       ========================= */
+
+    --success: #3F7D58;
+    --warning: #C58B2A;
+    --error: #B42318;
+    --info: #3B6EA8;
+
+
+    /* =========================
+       SHADOWS
+       ========================= */
+
+    --shadow-sm: 0 2px 8px rgba(90, 22, 32, 0.08);
+    --shadow-md: 0 6px 18px rgba(90, 22, 32, 0.12);
+    --shadow-lg: 0 10px 25px rgba(90, 22, 32, 0.15);
+
+
+    /* =========================
+       TRANSITIONS
+       ========================= */
+
+    --transition-fast: 0.2s ease;
+    --transition-normal: 0.3s ease;
+    --transition-slow: 0.5s ease;
+}
+
+/* 
+--primary          → اللون البرجندي الأساسي
+--primary-dark     → برجندي أغمق للـ hover / mobile
+--primary-light    → درجة برجندي أفتح
+
+--bg-main          → خلفية الموقع الأساسية
+--bg-secondary     → البيج
+--bg-white         → الأبيض
+
+--text-primary     → النص الأساسي الغامق
+--text-secondary   → النصوص الثانوية
+--text-light       → النص الأبيض
+--text-muted       → النص الباهت
+
+--accent-gold      → الـ Gold للـ accents
+--accent-beige     → Beige للـ hover والـ highlights
+
+--border-light     → الحدود
+
+--success          → نجاح
+--warning          → تحذير
+--error            → خطأ
+--info             → معلومات
+
+--shadow-*         → الظلال
+
+--transition-*     → الـ animations / transitions */

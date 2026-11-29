@@ -1,0 +1,227 @@
+/* ========== الـ Navbar ========== */
+*{
+    margin: 0;
+}
+.nav {
+  --nav-height: max(16vh, 80px); /* ارتفاع الـ Navbar، وبنستخدمه تاني في قايمة الموبايل */
+  background-color: var(--primary);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 3rem;
+  position: relative;
+  height: var(--nav-height);
+  z-index: 1000; /* يخلي الـ Navbar وقايمته فوق أي محتوى في الصفحة */
+}
+
+.nav ul {
+  display: flex;
+  list-style-type: none;
+}
+
+.nav ul li {
+  margin: 0 1rem;
+}
+
+/* ---------- اللينكات ---------- */
+.nav ul li a {
+  position: relative;
+  text-decoration: none;
+  color: var(--text-light);
+}
+
+.nav ul li a::after {
+  content: '';
+  position: absolute;
+  height: 0.2rem;
+  width: 0%;
+  top: 1.6rem;
+  right: 0.1rem;
+  background-color: var(--accent-beige);
+  border-radius: 20px;
+  transition: width 0.3s linear;
+}
+
+.nav ul li a:hover::after {
+  width: 100%;
+}
+
+.nav ul li a:hover {
+  color: var(--accent-beige);
+}
+
+/* زرار الموبايل جوه القايمة: مخفي في الكمبيوتر */
+.nav-mobile-action {
+  display: none;
+}
+
+/* ---------- اللوجو ---------- */
+.logo {
+  display: flex;
+  align-items: center;
+}
+
+.logo img {
+  height: 55px;
+  width: 65px;
+  border-radius: 50%;
+  padding: 0 1rem;
+}
+
+.logo h1 {
+  font-size: 1.5rem;
+  letter-spacing: 3px;
+  font-family: "Poppins";
+  color: var(--text-light);
+}
+
+/* ---------- الجزء اليمين: زرار الثيم + Register/Logout ---------- */
+.nav-right {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.theme-toggle {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  border: none;
+  background-color: rgba(255, 255, 255, 0.15);
+  font-size: 1.2rem;
+  cursor: pointer;
+  transition: transform 0.3s ease, background-color 0.3s ease;
+}
+
+.theme-toggle:hover {
+  background-color: rgba(255, 255, 255, 0.3);
+  transform: rotate(20deg);
+}
+
+.btn button {
+  border: none;
+  width: 100px;
+  height: 50px;
+  border-radius: 20px;
+  background-color: var(--bg-secondary);
+  color: var(--primary);
+  cursor: pointer;
+  transition: all var(--transition-normal);
+}
+
+/* هوفر: دهبي بنص عنابي غامق (تباين واضح بدل الأبيض الباهت) */
+.btn button:hover {
+  background-color: var(--accent-gold);
+  color: var(--primary-dark);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.25);
+}
+
+.btn button a {
+  text-decoration: none;
+  color: inherit; /* عشان لون النص ياخد لون الزرار في الهوفر */
+}
+
+/* ---------- زرار القايمة (الموبايل) ---------- */
+.toggle_button {
+  font-size: 1.8rem;
+  display: none;
+  color: var(--text-light);
+  cursor: pointer;
+}
+.theme-toggle i{
+  font-size: 1.5rem;
+ color: gold;
+}
+
+/* ========== الموبايل والشاشات الصغيرة ========== */
+@media screen and (max-width: 945px) {
+  .nav {
+    padding: 0 1.5rem;
+  }
+
+  .toggle_button {
+    display: block;
+  }
+
+  .nav-right {
+    gap: 0.8rem;
+  }
+
+  /* زرار الكمبيوتر يختفي، وبدله زرار جوه القايمة */
+  .btn {
+    display: none;
+  }
+
+  /* القايمة: لوحة بتنزل تحت الـ Navbar مباشرة وتغطي الصفحة */
+  .nav ul {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    height: calc(100vh - var(--nav-height));
+    box-sizing: border-box;
+    margin: 0;
+    padding: 2rem 0 0;
+    flex-direction: column;
+    align-items: center;
+    background-color: var(--primary-dark);
+    transform: translateX(-100%);
+    visibility: hidden;
+    transition: transform 0.35s ease, visibility 0.35s ease;
+    z-index: 1000;
+  }
+
+  .nav ul.active {
+    transform: translateX(0);
+    visibility: visible;
+  }
+
+  .nav ul li {
+    width: 80%;
+    margin: 0;
+    padding: 1.1rem 0;
+    font-size: 1.3rem;
+    text-align: center;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+  }
+
+  .nav ul li:last-child {
+    border-bottom: none;
+  }
+
+  /* الخط اللي بيظهر تحت اللينك في الكمبيوتر مش مناسب هنا */
+  .nav ul li a::after {
+    display: none;
+  }
+
+  /* خانة الزرار جوه القايمة: بتظهر هنا بس */
+  .nav ul li.nav-mobile-action {
+    display: block;
+    margin-top: 1.5rem;
+    border-bottom: none;
+  }
+
+  .nav ul li .nav-mobile-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 170px;
+    height: 50px;
+    border: none;
+    border-radius: 20px;
+    background-color: var(--bg-secondary);
+    color: var(--primary);
+    font-family: inherit;
+    font-size: 1rem;
+    text-decoration: none;
+    cursor: pointer;
+    transition: all var(--transition-normal);
+  }
+
+  .nav ul li .nav-mobile-btn:hover {
+    background-color: var(--accent-gold);
+    color: var(--primary-dark);
+    transform: translateY(-2px);
+  }
+}
