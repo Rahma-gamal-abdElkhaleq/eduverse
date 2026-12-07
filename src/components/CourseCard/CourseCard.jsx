@@ -7,7 +7,7 @@ function CourseCard({course}) {
    <>
    
    <div className='card'>
-    <img src={course.thumbnail} alt={course.title} />
+    <img src={course.thumbnail} alt={course.title} loading="lazy" width="100%" height="150px" />
     <h3>{course.title}</h3>
     <p>{course.description}</p>
     <p>{course.instructorName}</p>
