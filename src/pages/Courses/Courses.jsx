@@ -11,14 +11,9 @@ const { courses } = useContext(CoursesContext)
     <>
     <div className="courses-container">
 
-{courses.map((course)=>(
-<CourseCard
-key={course.id}
-   course={course}
-  
-  />
-
-  ))}
+{courses.map((course, index) => (
+  <CourseCard key={course.id} course={course} priority={index < 2} />
+))}
 
 </div>
 

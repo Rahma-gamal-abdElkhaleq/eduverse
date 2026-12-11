@@ -22,7 +22,12 @@ function handleClick() {
   return (
     <>
       <div className="header">
-        <img src={course.thumbnail} alt={course.title}     width="100%"  max-height="320px" loading="lazy" />
+        <img src={course.thumbnail}
+  alt={course.title}
+  width="800"
+  height="320"
+  fetchPriority="high" />
+
         <h1>{course.title}</h1>
         <p className="instructor">By {course.instructorName}</p>
         <div className="tags">
