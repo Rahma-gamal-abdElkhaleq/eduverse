@@ -1,7 +1,7 @@
 import React from 'react'
 import  '../../components/CourseCard/CourseCard.css'
 import { Link } from 'react-router-dom'
-function CourseCard({course}) {
+function CourseCard({ course, priority = false }) {
   
   return (
    <>
