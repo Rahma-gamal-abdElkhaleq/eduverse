@@ -4,3 +4,116 @@
   gap: 1.5rem;
   padding: 2rem 3rem;
 }
+.my-courses-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.5rem;
+  padding: 2rem 3rem;
+  align-items: stretch;
+}
+
+@media (max-width: 600px) {
+  .my-courses-grid {
+    grid-template-columns: 1fr;
+    padding: 1rem;
+  }
+}
+
+/* ===== My Courses Page ===== */
+.my-courses-page {
+  width: 100%;
+  min-height: 100vh;
+  padding: 35px 4%;
+  box-sizing: border-box;
+  background-color: var(--bg-main, #faf8f2);
+}
+
+/* ===== Page Header ===== */
+.my-courses-header {
+  margin-bottom: 25px;
+}
+
+.my-courses-header h1 {
+  color: var(--primary-dark, #800020);
+  font-size: 2rem;
+  font-weight: 700;
+  margin: 0 0 8px;
+}
+
+.my-courses-header p {
+  color: #777;
+  font-size: 1rem;
+  margin: 0;
+  line-height: 1.6;
+}
+
+/* ===== Filter Tabs ===== */
+.my-courses-tabs {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 25px 0 10px;
+  flex-wrap: wrap;
+}
+
+.my-courses-tab {
+  padding: 10px 22px;
+  border: 1px solid #eadada;
+  border-radius: 25px;
+  background-color: #fff;
+  color: #666;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.my-courses-tab:hover {
+  border-color: var(--primary-dark, #800020);
+  color: var(--primary-dark, #800020);
+}
+
+.my-courses-tab-active {
+  background-color: var(--primary-dark, #800020);
+  color: #fff;
+  border-color: var(--primary-dark, #800020);
+}
+
+.my-courses-tab-active:hover {
+  background-color: #681727;
+  color: #fff;
+}
+
+/* ===== Courses Grid ===== */
+.my-courses-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.5rem;
+  padding: 25px 0;
+  align-items: stretch;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 600px) {
+  .my-courses-page {
+    padding: 25px 1rem;
+  }
+
+  .my-courses-header h1 {
+    font-size: 1.6rem;
+  }
+
+  .my-courses-tabs {
+    gap: 8px;
+  }
+
+  .my-courses-tab {
+    padding: 9px 14px;
+    font-size: 0.82rem;
+  }
+
+  .my-courses-grid {
+    grid-template-columns: 1fr;
+    gap: 1.2rem;
+  }
+}

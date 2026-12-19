@@ -64,7 +64,7 @@ function MyCourses() {
 
       {myCourses.length === 0 ? (
         <div className="my-courses-empty">
-          <div className="my-courses-empty-icon">📚</div>
+          <div className="my-courses-empty-icon"></div>
           <h2>You haven't enrolled in any course yet</h2>
           <p>Browse the catalog and start your learning journey today.</p>
           <Link to="/courses" className="my-courses-browse-btn">
